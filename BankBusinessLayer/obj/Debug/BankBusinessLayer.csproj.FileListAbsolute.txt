@@ -1,0 +1,9 @@
+C:\Users\user\Desktop\FullBankProject-master\FullBankProject-master\BankBusinessLayer\bin\Debug\BankBusinessLayer.dll
+C:\Users\user\Desktop\FullBankProject-master\FullBankProject-master\BankBusinessLayer\bin\Debug\BankBusinessLayer.pdb
+C:\Users\user\Desktop\FullBankProject-master\FullBankProject-master\BankBusinessLayer\bin\Debug\BankDataAccessLayer.dll
+C:\Users\user\Desktop\FullBankProject-master\FullBankProject-master\BankBusinessLayer\bin\Debug\BankDataAccessLayer.pdb
+C:\Users\user\Desktop\FullBankProject-master\FullBankProject-master\BankBusinessLayer\obj\Debug\BankBusinessLayer.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\FullBankProject-master\FullBankProject-master\BankBusinessLayer\obj\Debug\BankBusinessLayer.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\FullBankProject-master\FullBankProject-master\BankBusinessLayer\obj\Debug\BankBusi.6BD26524.Up2Date
+C:\Users\user\Desktop\FullBankProject-master\FullBankProject-master\BankBusinessLayer\obj\Debug\BankBusinessLayer.dll
+C:\Users\user\Desktop\FullBankProject-master\FullBankProject-master\BankBusinessLayer\obj\Debug\BankBusinessLayer.pdb

@@ -1,0 +1,171 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\aspnetcore\\BankProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{919EA21C-9E45-4BB0-9C29-64D78525EE92}|..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\BankDataAccessLayer.csproj|c:\\users\\user\\desktop\\fullbankproject-master\\fullbankproject-master\\bankdataaccesslayer\\clsdataaccesssettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD259E5C-7A2D-405E-9383-6C4B01EA2E40}|..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankBusinessLayer\\BankBusinessLayer.csproj|c:\\users\\user\\desktop\\fullbankproject-master\\fullbankproject-master\\bankbusinesslayer\\clsuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD259E5C-7A2D-405E-9383-6C4B01EA2E40}|..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankBusinessLayer\\BankBusinessLayer.csproj|c:\\users\\user\\desktop\\fullbankproject-master\\fullbankproject-master\\bankbusinesslayer\\clsglobal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD259E5C-7A2D-405E-9383-6C4B01EA2E40}|..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankBusinessLayer\\BankBusinessLayer.csproj|c:\\users\\user\\desktop\\fullbankproject-master\\fullbankproject-master\\bankbusinesslayer\\clscurrencie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD259E5C-7A2D-405E-9383-6C4B01EA2E40}|..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankBusinessLayer\\BankBusinessLayer.csproj|c:\\users\\user\\desktop\\fullbankproject-master\\fullbankproject-master\\bankbusinesslayer\\clsclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{919EA21C-9E45-4BB0-9C29-64D78525EE92}|..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\BankDataAccessLayer.csproj|c:\\users\\user\\desktop\\fullbankproject-master\\fullbankproject-master\\bankdataaccesslayer\\clsclientdataaccesslayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{919EA21C-9E45-4BB0-9C29-64D78525EE92}|..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\BankDataAccessLayer.csproj|c:\\users\\user\\desktop\\fullbankproject-master\\fullbankproject-master\\bankdataaccesslayer\\clscurrenciedataaccesslayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{919EA21C-9E45-4BB0-9C29-64D78525EE92}|..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\BankDataAccessLayer.csproj|c:\\users\\user\\desktop\\fullbankproject-master\\fullbankproject-master\\bankdataaccesslayer\\clsloginregistersdataaccesslayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{919EA21C-9E45-4BB0-9C29-64D78525EE92}|..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\BankDataAccessLayer.csproj|c:\\users\\user\\desktop\\fullbankproject-master\\fullbankproject-master\\bankdataaccesslayer\\clstransfersdataaccesslayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{919EA21C-9E45-4BB0-9C29-64D78525EE92}|..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\BankDataAccessLayer.csproj|c:\\users\\user\\desktop\\fullbankproject-master\\fullbankproject-master\\bankdataaccesslayer\\clsuserdataaccesslayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "clsUser.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankBusinessLayer\\clsUser.cs",
+              "RelativeDocumentMoniker": "..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankBusinessLayer\\clsUser.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankBusinessLayer\\clsUser.cs",
+              "RelativeToolTip": "..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankBusinessLayer\\clsUser.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAqwJ0AAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T01:02:13.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "clsGlobal.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankBusinessLayer\\clsGlobal.cs",
+              "RelativeDocumentMoniker": "..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankBusinessLayer\\clsGlobal.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankBusinessLayer\\clsGlobal.cs",
+              "RelativeToolTip": "..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankBusinessLayer\\clsGlobal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T01:02:06.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "clsCurrencie.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankBusinessLayer\\clsCurrencie.cs",
+              "RelativeDocumentMoniker": "..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankBusinessLayer\\clsCurrencie.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankBusinessLayer\\clsCurrencie.cs",
+              "RelativeToolTip": "..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankBusinessLayer\\clsCurrencie.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T01:01:52.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "clsClient.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankBusinessLayer\\clsClient.cs",
+              "RelativeDocumentMoniker": "..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankBusinessLayer\\clsClient.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankBusinessLayer\\clsClient.cs",
+              "RelativeToolTip": "..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankBusinessLayer\\clsClient.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T01:01:42.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "clsClientDataAccessLayer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\clsClientDataAccessLayer.cs",
+              "RelativeDocumentMoniker": "..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\clsClientDataAccessLayer.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\clsClientDataAccessLayer.cs",
+              "RelativeToolTip": "..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\clsClientDataAccessLayer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T01:01:36.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "clsCurrencieDataAccessLayer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\clsCurrencieDataAccessLayer.cs",
+              "RelativeDocumentMoniker": "..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\clsCurrencieDataAccessLayer.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\clsCurrencieDataAccessLayer.cs",
+              "RelativeToolTip": "..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\clsCurrencieDataAccessLayer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T01:01:30.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "clsDataAccessSettings.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\clsDataAccessSettings.cs",
+              "RelativeDocumentMoniker": "..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\clsDataAccessSettings.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\clsDataAccessSettings.cs",
+              "RelativeToolTip": "..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\clsDataAccessSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T01:01:28.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "clsLoginRegistersDataAccessLayer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\clsLoginRegistersDataAccessLayer.cs",
+              "RelativeDocumentMoniker": "..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\clsLoginRegistersDataAccessLayer.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\clsLoginRegistersDataAccessLayer.cs",
+              "RelativeToolTip": "..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\clsLoginRegistersDataAccessLayer.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T01:01:14.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "clsTransfersDataAccessLayer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\clsTransfersDataAccessLayer.cs",
+              "RelativeDocumentMoniker": "..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\clsTransfersDataAccessLayer.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\clsTransfersDataAccessLayer.cs",
+              "RelativeToolTip": "..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\clsTransfersDataAccessLayer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T01:01:12.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "clsUserDataAccessLayer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\clsUserDataAccessLayer.cs",
+              "RelativeDocumentMoniker": "..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\clsUserDataAccessLayer.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\clsUserDataAccessLayer.cs",
+              "RelativeToolTip": "..\\..\\Users\\user\\Desktop\\FullBankProject-master\\FullBankProject-master\\BankDataAccessLayer\\clsUserDataAccessLayer.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAAAA8AAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T01:00:46.277Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

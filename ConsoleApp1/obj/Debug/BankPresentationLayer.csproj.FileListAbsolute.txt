@@ -1,0 +1,12 @@
+C:\Users\user\Desktop\FullBankProject-master\FullBankProject-master\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+C:\Users\user\Desktop\FullBankProject-master\FullBankProject-master\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+C:\Users\user\Desktop\FullBankProject-master\FullBankProject-master\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+C:\Users\user\Desktop\FullBankProject-master\FullBankProject-master\ConsoleApp1\bin\Debug\BankBusinessLayer.dll
+C:\Users\user\Desktop\FullBankProject-master\FullBankProject-master\ConsoleApp1\bin\Debug\BankDataAccessLayer.dll
+C:\Users\user\Desktop\FullBankProject-master\FullBankProject-master\ConsoleApp1\bin\Debug\BankBusinessLayer.pdb
+C:\Users\user\Desktop\FullBankProject-master\FullBankProject-master\ConsoleApp1\bin\Debug\BankDataAccessLayer.pdb
+C:\Users\user\Desktop\FullBankProject-master\FullBankProject-master\ConsoleApp1\obj\Debug\BankPresentationLayer.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\FullBankProject-master\FullBankProject-master\ConsoleApp1\obj\Debug\BankPresentationLayer.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\FullBankProject-master\FullBankProject-master\ConsoleApp1\obj\Debug\BankPres.A4EF91CE.Up2Date
+C:\Users\user\Desktop\FullBankProject-master\FullBankProject-master\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+C:\Users\user\Desktop\FullBankProject-master\FullBankProject-master\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
